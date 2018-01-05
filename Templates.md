@@ -1,7 +1,8 @@
 
 
 ## Template 1
-`#!/usr/bin/env python3
+```
+#!/usr/bin/env python3
 
 # Copyright (c) 2017 Emmanuel Georjon.
 #
@@ -17,10 +18,10 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-'''Template Python code for programming Cozmo through the SDK.
+\'''Template Python code for programming Cozmo through the SDK.
 
 
-'''
+\'''
 
 
 import asyncio
@@ -40,13 +41,13 @@ CONSTANT_WITH_CAPS = "values"
 	
 
 Class MyClass():
-    '''Class template.
+    \'''Class template.
 
     Description of the class template
 
     Args:
         robot (cozmo.robot.Robot): instance of the robot connected from run_program.
-    '''
+    \'''
 	
 	
 	def __init__(self, robot: cozmo.robot.Robot):
@@ -57,9 +58,9 @@ Class MyClass():
 		# End of __init__
 
     async def run(self):
-        '''Program runs until typing CRTL+C into Terminal/Command Prompt, 
+       \'''Program runs until typing CRTL+C into Terminal/Command Prompt, 
         or by closing the viewer window.
-        '''    
+        \'''    
         print("code")
 
 	#End of class MyClass
@@ -76,6 +77,7 @@ if __name__ == '__main__':
 	cozmo.robot.Robot.drive_off_charger_on_connect = True
 
 	# Start
-	cozmo.run_program(cozmo_program)`
+	cozmo.run_program(cozmo_program)
+```
 
 ## Template 2
