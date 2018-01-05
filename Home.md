@@ -8,7 +8,7 @@ Welcome to the cozmo-template wiki!
 
 ## General codes/ Templates
 
-* [Templates](./wiki/Templates)
+* [Templates](./Templates)
 
 ## Get/ Analyze images
 
