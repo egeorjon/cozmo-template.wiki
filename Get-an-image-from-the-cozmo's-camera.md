@@ -1,7 +1,7 @@
 
 # First example
 
-Get this approach from the script[02_cozmo_face_mirror.py](https://github.com/anki/cozmo-python-sdk/blob/master/examples/tutorials/02_cozmo_face/02_cozmo_face_mirror.py) from the SDK examples
+Get this approach from the script [02_cozmo_face_mirror.py](https://github.com/anki/cozmo-python-sdk/blob/master/examples/tutorials/02_cozmo_face/02_cozmo_face_mirror.py) from the SDK examples
 
 ```python
     robot.camera.image_stream_enabled = True
